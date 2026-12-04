@@ -27,6 +27,10 @@
 	</types>
 	<types>
 		<members>eoiUnitSearchTable</members>
+		<name>CustomTab</name>
+	</types>
+	<types>
+		<members>eoiUnitSearchTable</members>
 		<name>FlexiPage</name>
 	</types>
 	<types>
