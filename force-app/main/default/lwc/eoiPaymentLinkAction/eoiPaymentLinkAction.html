@@ -1,0 +1,95 @@
+<template>
+
+    <lightning-quick-action-panel
+        header="Generate Payment Link">
+
+        <div class="content">
+
+            <template if:true={isLoading}>
+                <div class="loading">
+                    <lightning-spinner
+                        alternative-text="Generating payment link"
+                        size="medium"
+                        class="spinner">
+                    </lightning-spinner>
+
+                    <p>Generating payment link...</p>
+                </div>
+            </template>
+
+            <template if:false={isLoading}>
+
+                <template if:true={errorMessage}>
+                    <div class="error">
+                        <lightning-icon
+                            icon-name="utility:error"
+                            size="small">
+                        </lightning-icon>
+
+                        <span>{errorMessage}</span>
+                    </div>
+                </template>
+
+                <template if:true={paymentUrl}>
+
+                    <div class="success">
+
+                        <lightning-icon
+                            icon-name="utility:success"
+                            size="small">
+                        </lightning-icon>
+
+                        <div>
+                            <h3>Payment Link Ready</h3>
+                            <p>
+                                The Razorpay payment link is ready
+                                for this EOI.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="link-container">
+
+                        <lightning-input
+                            label="Payment Link"
+                            value={paymentUrl}
+                            readonly>
+                        </lightning-input>
+
+                        <lightning-button
+                            class="copy-button"
+                            label="Copy Link"
+                            icon-name="utility:copy"
+                            onclick={handleCopy}>
+                        </lightning-button>
+
+                    </div>
+
+                </template>
+
+            </template>
+
+        </div>
+
+        <div slot="footer">
+
+            <lightning-button
+                label="Close"
+                onclick={handleClose}>
+            </lightning-button>
+
+            <template if:true={paymentUrl}>
+                <lightning-button
+                    variant="brand"
+                    label="Open Payment Page"
+                    class="slds-m-left_small"
+                    onclick={handleOpenPayment}>
+                </lightning-button>
+            </template>
+
+        </div>
+
+    </lightning-quick-action-panel>
+
+</template>

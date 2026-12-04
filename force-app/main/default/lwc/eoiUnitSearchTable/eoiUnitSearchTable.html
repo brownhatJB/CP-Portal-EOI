@@ -1,0 +1,105 @@
+<template>
+
+    <lightning-card title="EOI Unit Search Table">
+
+        <template if:true={loading}>
+            <lightning-spinner
+                alternative-text="Loading">
+            </lightning-spinner>
+        </template>
+
+
+        <div class="slds-p-around_medium">
+
+            <!-- Filters -->
+            <div class="slds-box slds-m-bottom_medium">
+
+                <div class="slds-grid slds-wrap slds-gutters">
+
+                    <div class="slds-col slds-size_1-of-2">
+
+                        <lightning-input
+                            label="Project"
+                            value={projectName}
+                            disabled>
+                        </lightning-input>
+
+                    </div>
+
+
+                    <div class="slds-col slds-size_1-of-2">
+
+                        <lightning-input
+                            label="Unit Type"
+                            value={unitTypeName}
+                            disabled>
+                        </lightning-input>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Units -->
+            <template if:true={units.length}>
+
+                <lightning-datatable
+                    key-field="Id"
+                    data={units}
+                    columns={columns}
+                    max-row-selection="1"
+                    selected-rows={selectedRows}
+                    onrowselection={handleSelection}>
+                </lightning-datatable>
+
+
+                <div class="slds-m-top_medium slds-text-align_right">
+
+                    <lightning-button
+                        label="Cancel"
+                        onclick={handleCancel}
+                        class="slds-m-right_small">
+                    </lightning-button>
+
+
+                    <lightning-button
+                        variant="brand"
+                        label="Allocate Unit"
+                        onclick={handleAllocate}
+                        disabled={disableAllocate}>
+                    </lightning-button>
+
+                </div>
+
+            </template>
+
+
+            <!-- No units -->
+            <template if:true={showNoUnits}>
+
+                <div class="slds-p-around_large slds-text-align_center">
+
+                    No available units found for the selected
+                    Project and Unit Type.
+
+                </div>
+
+
+                <div class="slds-text-align_right">
+
+                    <lightning-button
+                        label="Cancel"
+                        onclick={handleCancel}>
+                    </lightning-button>
+
+                </div>
+
+            </template>
+
+        </div>
+
+    </lightning-card>
+
+</template>

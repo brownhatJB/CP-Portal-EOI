@@ -32,5 +32,17 @@
 		<members>RTF_Update_checkbox_in_EOI_s_Related_Offer</members>
 		<name>Flow</name>
 	</types>
+	<types>
+		<members>appointmentCreationAction</members>
+		<members>cpCreateEoiModal</members>
+		<members>cpEoiDetails</members>
+		<members>cpEoiGuestLogin</members>
+		<members>cpEoiList</members>
+		<members>cpEoiPage</members>
+		<members>cpNavbar</members>
+		<members>eoiPaymentLinkAction</members>
+		<members>eoiUnitSearchTable</members>
+		<name>LightningComponentBundle</name>
+	</types>
 	<version>68.0</version>
 </Package>
