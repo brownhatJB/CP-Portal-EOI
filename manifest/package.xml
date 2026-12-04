@@ -17,5 +17,9 @@
 		<members>RazorpayWebhookSecurity</members>
 		<name>ApexClass</name>
 	</types>
+	<types>
+		<members>eoiUnitSearchTable</members>
+		<name>FlexiPage</name>
+	</types>
 	<version>68.0</version>
 </Package>
