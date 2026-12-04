@@ -21,5 +21,16 @@
 		<members>eoiUnitSearchTable</members>
 		<name>FlexiPage</name>
 	</types>
+	<types>
+		<members>Account_and_Leads_Mapping_Flow_for_Community_User</members>
+		<members>Approval_Process_EOI_Refund_Process</members>
+		<members>EOI_Contact_Process_Completed_Flag_Update_Flow</members>
+		<members>EOI_Payment_Received_Update_Flow</members>
+		<members>RTF_Calculate_EOI_Amount</members>
+		<members>RTF_Create_Payable_for_Approved_EOI_Refund</members>
+		<members>RTF_Unit_Status_Update</members>
+		<members>RTF_Update_checkbox_in_EOI_s_Related_Offer</members>
+		<name>Flow</name>
+	</types>
 	<version>68.0</version>
 </Package>
