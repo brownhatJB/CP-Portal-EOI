@@ -56,5 +56,10 @@
 		<members>eoiUnitSearchTable</members>
 		<name>LightningComponentBundle</name>
 	</types>
+	<types>
+		<members>Expression_Of_Interest__c.Generate_Payment_Link</members>
+		<members>Lead.Create_Appointment</members>
+		<name>QuickAction</name>
+	</types>
 	<version>68.0</version>
 </Package>
