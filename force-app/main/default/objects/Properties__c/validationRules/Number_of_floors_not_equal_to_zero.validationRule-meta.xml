@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ValidationRule xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Number_of_floors_not_equal_to_zero</fullName>
+    <active>true</active>
+    <description>Under Properties object, no .of floors cannot be zero</description>
+    <errorConditionFormula>No_of_Floors__c  = 0</errorConditionFormula>
+    <errorDisplayField>No_of_Floors__c</errorDisplayField>
+    <errorMessage>No. of floors cannot be Zero</errorMessage>
+</ValidationRule>

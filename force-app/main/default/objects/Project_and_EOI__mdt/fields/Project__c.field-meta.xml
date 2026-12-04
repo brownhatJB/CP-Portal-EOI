@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Project__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Project</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Lotus Living</fullName>
+                <default>true</default>
+                <label>Lotus Living</label>
+            </value>
+            <value>
+                <fullName>Heritage Homes</fullName>
+                <default>false</default>
+                <label>Heritage Homes</label>
+            </value>
+            <value>
+                <fullName>Sunset Builders</fullName>
+                <default>false</default>
+                <label>Sunset Builders</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

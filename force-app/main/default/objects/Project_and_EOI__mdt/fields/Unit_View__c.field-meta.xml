@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Unit_View__c</fullName>
+    <fieldManageability>DeveloperControlled</fieldManageability>
+    <label>Unit View</label>
+    <required>false</required>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Palm View</fullName>
+                <default>true</default>
+                <label>Palm View</label>
+            </value>
+            <value>
+                <fullName>Garden View</fullName>
+                <default>false</default>
+                <label>Garden View</label>
+            </value>
+            <value>
+                <fullName>Neighbor View</fullName>
+                <default>false</default>
+                <label>Neighbor View</label>
+            </value>
+            <value>
+                <fullName>Road View</fullName>
+                <default>false</default>
+                <label>Road View</label>
+            </value>
+            <value>
+                <fullName>Partial Sea View</fullName>
+                <default>false</default>
+                <label>Partial Sea View</label>
+            </value>
+            <value>
+                <fullName>Pool</fullName>
+                <default>false</default>
+                <label>Pool</label>
+            </value>
+            <value>
+                <fullName>Lake</fullName>
+                <default>false</default>
+                <label>Lake</label>
+            </value>
+            <value>
+                <fullName>Sea</fullName>
+                <default>false</default>
+                <label>Sea</label>
+            </value>
+            <value>
+                <fullName>City</fullName>
+                <default>false</default>
+                <label>City</label>
+            </value>
+            <value>
+                <fullName>Waterfront</fullName>
+                <default>false</default>
+                <label>Waterfront</label>
+            </value>
+            <value>
+                <fullName>Golf Course</fullName>
+                <default>false</default>
+                <label>Golf Course</label>
+            </value>
+            <value>
+                <fullName>Racing Track</fullName>
+                <default>false</default>
+                <label>Racing Track</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

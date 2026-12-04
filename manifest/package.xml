@@ -18,6 +18,14 @@
 		<name>ApexClass</name>
 	</types>
 	<types>
+		<members>Expression_Of_Interest__c</members>
+		<members>OTP_Verification__c</members>
+		<members>Project_and_EOI__mdt</members>
+		<members>Properties__c</members>
+		<members>Temporary_Guest_Session__c</members>
+		<name>CustomObject</name>
+	</types>
+	<types>
 		<members>eoiUnitSearchTable</members>
 		<name>FlexiPage</name>
 	</types>
